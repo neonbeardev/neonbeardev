@@ -1,1 +1,1 @@
-[Introduction to Cybersecurity Awareness.pdf](https://github.com/user-attachments/files/35914550/Introduction.to.Cybersecurity.Awareness.pdf)
+![Introduction to Cybersecurity Awareness](https://github.com/user-attachments/assets/fb6ab5d9-8bcf-4829-83d9-a4cbd57f2b57)
